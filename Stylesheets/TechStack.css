@@ -1,0 +1,100 @@
+/* Background Section */
+
+
+/* Scrolling Container */
+.scrolling-wrapper {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  height: 120px;
+}
+
+.scrolling-content {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  width: max-content;
+  animation: scroll-left 50s linear infinite;
+}
+
+.scrolling-wrapper:hover .scrolling-content {
+  animation-play-state: paused;
+}
+
+/* Logos */
+.tech-logo {
+  height: 100px;
+  width: auto;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+/* Scroll Animation */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ✅ Tablets (<=1024px) */
+@media screen and (max-width: 1024px) {
+  .tech-logo {
+    height: 80px;
+  }
+  .scrolling-wrapper {
+    height: 100px;
+  }
+}
+
+/* ✅ Mobiles (<=768px) */
+@media screen and (max-width: 768px) {
+  .techstack-bg {
+    margin-top: -50px;
+    background-attachment: scroll; /* iOS/Android fix */
+  }
+
+  .scrolling-wrapper {
+    height: auto;
+    overflow-x: hidden;
+    /* overflow-y: hidden; */
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .scrolling-content {
+    gap: 30px;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    /* 👇 keep animation active */
+    animation: scroll-left 15s linear infinite;
+  }
+
+  .tech-logo {
+    height: 60px;
+  }
+}
+
+/* ✅ Small Mobiles (<=480px, like iPhone SE) */
+@media screen and (max-width: 480px) {
+  .tech-logo {
+    height: 50px;
+  }
+  .scrolling-content {
+    gap: 20px;
+  }
+}
+
+/* ✅ Extra Small Screens (<=380px, like Galaxy S8+) */
+@media screen and (max-width: 380px) {
+  .tech-logo {
+    height: 40px;
+  }
+  .scrolling-content {
+    gap: 15px;
+  }
+  .scrolling-wrapper {
+    height: 80px;
+  }
+}

@@ -1,0 +1,113 @@
+/* Contact Form */
+
+.form-bg {
+  background: url("https://cdn.pixabay.com/photo/2016/10/11/21/43/geometric-1732847_1280.jpg") no-repeat
+    center center;
+  background-size: cover;
+  background-attachment: fixed; /* nice effect on desktop */
+  width: 100%;
+  min-height: 50vh;
+  position: relative;
+}
+
+/* Overlay */
+.form-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(31, 32, 32, 0.3);
+  z-index: 2;
+  overflow-x: hidden;
+}
+
+.form-bg > * {
+  position: relative;
+  z-index: 3; /* content always above overlay */
+}
+
+/* .contact-form { */
+  /* background: rgb(15, 15, 43); */
+  /* padding: 0px; */
+  /* border-radius: 15px; */
+  /* border: 1px solid  rgb(51, 51, 51); */
+/* } */
+
+.form-control{
+padding: 0.8rem !important;
+/* background-color: black; */
+border-radius: 8px;
+border: none !important;
+}
+
+.form-label{
+  color: white;
+}
+
+.form-select{
+padding: 0.8rem !important;
+/* background-color: black; */
+border: none !important;
+}
+
+.form-control-custom {
+  background: rgba(24, 31, 48,0.5);
+  /* border: 1px solid  rgb(51, 51, 51); */
+  color: rgb(255, 255, 255);
+  /* border-radius: 20px; */
+  /* padding: 12px 15px; */
+
+}
+
+.form-control-custom:focus {
+  border-color:  rgb(108, 174, 225);
+  color: rgb(255, 255, 255);
+  box-shadow: 0 0 0 0.2rem rgba(100, 181, 246, 0.25);
+}
+
+/* Responsive Adjustments for Contact Form */
+
+/* Small screens and mobile devices */
+@media (max-width: 992px) {
+  #contact {
+    padding: 50px 20px;
+  }
+
+  .contact-form {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* space between fields */
+    box-sizing: border-box;
+  }
+
+  .form-control,
+  .form-select,
+  .form-control-custom {
+    width: 100%;
+  }
+}
+
+/* Extra small screens (mobile) */
+@media (max-width: 576px) {
+  #contact {
+    padding: 40px 10px;
+  }
+
+  .contact-form {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .form-control,
+  .form-select,
+  .form-control-custom {
+    padding: 0.7rem !important;
+  }
+
+  .contact-form button {
+    width: 100%;
+    font-size: 14px;
+    padding: 0.6rem 0.8rem;
+  }
+}

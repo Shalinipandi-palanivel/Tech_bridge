@@ -1,0 +1,92 @@
+/* General */
+.header {
+ background: linear-gradient(black);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header .logo img {
+  height: 60px;
+  width: auto;
+}
+
+/* Desktop Menu */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #f39c12; /* hover color */
+}
+
+/* Hamburger hidden by default */
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+/* Ensure nav-menu works on all screen sizes */
+@media (max-width: 768px) {
+  .nav-menu {
+    position: fixed;       /* Cover part of screen */
+    top: 0;
+    right: -100%;          /* Hidden initially */
+    height: 100vh;         /* Full height */
+    width: 250px;          /* Fixed width, adjust if needed */
+    flex-direction: column;
+    background-color: #1f1c2c;
+    padding: 60px 20px;    /* Space for logo/header */
+    gap: 20px;
+    transition: right 0.3s ease-in-out;
+    z-index: 10000;        /* Above everything */
+  }
+
+  .nav-menu.active {
+    right: 0;
+  }
+
+  .menu-toggle {
+    display: block;
+    z-index: 11000;        /* Above menu */
+  }
+
+  /* Menu items full width for tap-friendly links */
+  .nav-menu li {
+    width: 100%;
+  }
+
+  .nav-menu li a {
+    display: block;
+    width: 100%;
+    font-size: 16px;
+    padding: 12px 0;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+  .nav-menu {
+    width: 100%;           /* Full screen on tiny devices */
+    padding: 80px 20px;
+  }
+
+  .nav-menu li a {
+    font-size: 14px;
+    padding: 10px 0;
+  }
+
+  .logo img {
+    height: 40px;
+  }
+}
+

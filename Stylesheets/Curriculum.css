@@ -1,0 +1,40 @@
+
+.tech-item {
+  background: rgba(10, 13, 20, 0.5);
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid rgb(51, 51, 51);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tech-item:hover {
+  border-color: rgb(108, 174, 225);
+  transform: translateY(-5px);
+}
+
+.tech-item i {
+  font-size: 2.5rem;
+  color: rgb(108, 174, 225);
+  margin-bottom: 15px;
+}
+
+.tech-stack-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+  text-align: left;
+}
+
+.card-custom1 {
+  background: rgba(10, 13, 20, 0.5);
+  border: 1px solid rgb(51, 51, 51);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+.card-custom1:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(26, 35, 126, 0.2);
+  border-color: rgb(108, 174, 225);
+}

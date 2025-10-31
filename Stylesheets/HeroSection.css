@@ -1,0 +1,68 @@
+.hero-section {
+  background: linear-gradient(135deg, rgb(0, 0, 0) 0%, rgb(38, 40, 71) 100%);
+  min-height: 100vh;
+  align-items: center;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.text-hero-title{
+  font-size: 5rem !important;
+}
+
+.display-3 {
+  line-height: 1.2;
+}
+
+.text-accent{
+  color:   rgb(38, 149, 209);
+}
+
+
+.btn-primary-custom {
+  background: linear-gradient(135deg, rgb(12, 164, 224) 0%, rgb(32, 80, 36) 100%);
+  border: none;
+  color: rgb(255, 255, 255);
+  font-weight: 800;
+  padding: 12px 30px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+  background: rgb(36, 58, 92);
+  color: rgb(255, 255, 255);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(26, 35, 126, 0.3);
+}
+
+.btn-outline-custom {
+  border: 2px solid rgb(38, 149, 209);
+  color: rgb(245, 246, 247);
+  background: transparent;
+  font-weight: 500;
+  padding: 12px 30px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-custom:hover {
+  background: rgb(61, 134, 173);
+  color: rgb(0, 0, 0);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 80vh;
+  }
+
+  .section-padding {
+    padding: 50px 0;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+}

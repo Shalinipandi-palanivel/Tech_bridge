@@ -1,0 +1,31 @@
+
+.program-title{
+font-size: 3.5rem;
+font-weight: 700;
+}
+
+.program-content{
+ 
+  position: relative;
+  z-index: 2;
+
+}
+
+.card-custom {
+  background: white;
+  border: 1px solid rgb(51, 51, 51);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+.card-custom:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(26, 35, 126, 0.2);
+  border-color: rgb(108, 174, 225);
+}
+
+.glow-gif {
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5),
+              0 0 40px rgba(0, 255, 255, 0.3),
+              0 0 60px rgba(0, 255, 255, 0.2);
+  transition: box-shadow 0.3s ease-in-out;
+}

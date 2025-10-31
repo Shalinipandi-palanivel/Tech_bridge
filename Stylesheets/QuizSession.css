@@ -1,0 +1,113 @@
+.quiz-session {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;   /* full screen height */
+  background: linear-gradient(135deg, #0d1117, #0a192f); /* black/blue bg */
+  padding: 2rem;
+}
+
+/* Card wrapper for quiz */
+.card-quiz {
+  background: linear-gradient(135deg, #0d1117, #0a192f);
+  color: #e6f1ff;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+  width: 80%;
+  max-width: 800px;
+}
+
+/* Question box */
+.question-box {
+  background: #161b22;
+  border: 1px solid #21262d;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  color: #e6f1ff;
+}
+
+/* Question title */
+.question-box h2 {
+  color: #58a6ff;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Options */
+.list-group .list-group-item {
+  background: #161b22;
+  color: #c9d1d9;
+  border: 1px solid #21262d;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  width: 100%;
+}
+
+.list-group .list-group-item:hover {
+  background: #1f2937;
+  border-color: #58a6ff;
+  color: #fff;
+}
+
+.list-group .list-group-item.active {
+  background: #0d6efd;
+  color: #fff;
+  border-color: #0d6efd;
+}
+
+/* Result card */
+.recommendation-card {
+  background: #161b22;
+  border: 1px solid #21262d;
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: left;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.recommendation-card:hover {
+  background: #f8f9fa; /* light background */
+  color: #000; /* switch to black text */
+}
+
+.recommendation-card h3 {
+  color: #58a6ff;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+.btn-outline-secondary {
+  border-color: #58a6ff;
+  color: #58a6ff;
+  border-radius: 0.5rem;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #58a6ff;
+  color: #0d1117;
+}
+
+/* Progress */
+.progress {
+  height: 10px;
+  background: #21262d;
+  border-radius: 0.5rem;
+}
+
+.progress-bar {
+  background-color: #58a6ff;
+}

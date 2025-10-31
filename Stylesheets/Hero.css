@@ -1,0 +1,238 @@
+.hero,
+#enquire,
+#contact,
+.contact,
+.overview,
+#program,
+#curriculum,
+#timeline,
+#monthtimeline,
+.monthtimeline,
+.techstack-bg,
+.kit {
+  background: linear-gradient(180deg, black, #243b55, black);
+}
+
+.guarantee {
+  background: linear-gradient(180deg, black, #243b55, black);
+  color: white;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #32ff7e 0%, #00d4ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #4eb462 0%, #069cf8 100%);
+}
+
+/* .professional-glow {
+  background: linear-gradient(45deg, #00f7ffbb, #892be2bb, #00f7ffc4);
+  backdrop-filter: blur(5px);
+}
+.professional-glow:hover {
+  animation: gradientShift 15s ease infinite;
+  background: linear-gradient(
+    270deg,
+    #4eb462,
+    #069cf8,
+    #2bbde2bb,
+    #892be2bb,
+    #2b90e2bb
+  );
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+} */
+
+.prize-amount {
+  display: inline-block;
+  border-radius: 70px;
+  background: linear-gradient(45deg, #00f7ffbb, #892be2bb, #00f7ffc4);
+  background-size: 300% 300%;
+  color: white;
+  text-shadow: 0 0 10px rgba(200, 255, 255, 0.8),
+    0 0 25px rgba(140, 255, 255, 0.6);
+  box-shadow: 0 0 25px rgba(0, 255, 200, 0.4),
+    inset 0 0 15px rgba(255, 255, 255, 0.2);
+  animation: glowPulse 3s ease-in-out infinite, gradientShift 6s linear infinite;
+  backdrop-filter: blur(8px); /* Optional: adds a frosted glass effect */
+}
+
+/* Glow pulsing animation */
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 15px rgba(0, 255, 200, 0.3),
+      inset 0 0 10px rgba(255, 255, 255, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(0, 255, 255, 0.8),
+      inset 0 0 25px rgba(255, 255, 255, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 15px rgba(0, 255, 200, 0.3),
+      inset 0 0 10px rgba(255, 255, 255, 0.1);
+  }
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes scaleInBounce {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  80% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-scale-in-bounce {
+  animation: scaleInBounce 0.6s ease-out forwards;
+}
+
+.heroimg {
+  display: block;
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transform-style: preserve-3d;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5), 0 0 40px rgba(0, 255, 255, 0.3),
+    0 0 60px rgba(0, 255, 255, 0.2);
+  /* box-shadow: 0 0 20px rgba(13, 14, 14, 0.5); */
+
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.heroimg:hover {
+  transform: rotateY(15deg) rotateX(10deg) scale(1.05);
+  /* box-shadow: 0 0 20px rgba(0, 255, 255, 0.5), 0 0 40px rgba(0, 255, 255, 0.3),
+    0 0 60px rgba(0, 255, 255, 0.2); */
+}
+
+.programimg {
+  display: block;
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transform-style: preserve-3d;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(13, 14, 14, 0.5);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.name {
+  font-size: 4rem;
+  font-family: "Merriweather", serif;
+}
+.new-content {
+  line-height: 2rem;
+}
+
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(99, 102, 241, 0.2);
+}
+
+.nbmedia {
+  font-size: 3rem;
+}
+
+/* Highlight glowing text with a gradient */
+.gradient-text-glow {
+  background: white;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  position: relative;
+  z-index: 2;
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+/* Glowing shimmer background */
+.highlight-venue::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #00b2ff, #141b3f);
+  z-index: 1;
+  pointer-events: none;
+  animation: pulse-glow 6s linear infinite;
+  border-radius: 1rem;
+}
+
+/* Keep text and icon above the shimmer */
+.highlight-venue > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Icon styling */
+.venue-icon {
+  width: 100%;
+  max-width: 200px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 6px rgba(0, 178, 255, 0.5));
+}
+
+/* Optional glow animation */
+@keyframes pulse-glow {
+  0% {
+    text-shadow: 0 0 10px rgba(0, 198, 255, 0.4);
+  }
+  50% {
+    text-shadow: 0 0 50px rgba(0, 114, 255, 0.7);
+  }
+  100% {
+    text-shadow: 0 0 80px rgba(0, 198, 255, 0.4);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .tagline {
+    margin-top: 10px !important;
+  }
+}
